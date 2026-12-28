@@ -91,6 +91,24 @@ nav {
     display: block;
 }
 
+.service {
+    text-align: left;
+    margin-top: 5px;
+    padding-left: 24px;
+    list-style-type: disc;
+}
+.service li {
+    margin-bottom: 3px;
+}
+.service li::marker {
+    color: #999;
+    font-size: 0.8em;
+}
+.service .entries {
+    display: inline-block;
+    vertical-align: top;
+}
+
 iframe {
    display: block;
    height: 70vh;
